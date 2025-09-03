@@ -4,13 +4,13 @@
 
 <nav class="flex justify-center gap-5 bg-gray-800 p-4 rounded-md">
 	<a href="/admin/events" class="text-white font-bold px-4 py-2 rounded-md transition duration-300 hover:bg-gray-600">
-		Events
+		Foods
 	</a>
 	<a href="/admin/locations" class="text-white font-bold px-4 py-2 rounded-md transition duration-300 hover:bg-gray-600">
-		Locations
+		Ingredients
 	</a>
 	<a href="/admin/category" class="text-white font-bold px-4 py-2 rounded-md transition duration-300 hover:bg-gray-600">
-		Category
+		Category of food
 	</a>
 </nav>
 

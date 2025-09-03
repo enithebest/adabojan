@@ -15,8 +15,9 @@ export const handle = async ({ event, resolve }) => {
     if (users.length === 0) {
         // if no user is found remove the session cookie
         event.cookies.set('session', '', {
-            maxAge: -1,
-        });
+          maxAge: -1,
+          path: '/', // ← This is the fix
+      });
         return await resolve(event)
     }
 

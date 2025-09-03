@@ -12,6 +12,7 @@
             filteredEvents = data.events.filter(event => event.category_id === selectedCategory.id);
         }
     }  
+
 </script>
 
 <div class="max-w-lg mx-auto p-6 bg-white shadow-md rounded-lg mt-10">
@@ -26,16 +27,16 @@
             </form>
         </div>
     {:else}
-        <p class="text-center text-gray-700">You are not logged in.</p>
+        <p class="text-center text-gray-700"></p>
         <p class="text-center mt-2">
-            <a href="/login" class="text-blue-500 hover:underline">Login</a> or 
-            <a href="/register" class="text-blue-500 hover:underline">Register</a>
+            <a href="/login" class="text-blue-500 hover:underline">admin</a>
+  
         </p>
     {/if}
 </div>
 
 <div class="max-w-lg mx-auto p-6 bg-white shadow-md rounded-lg mt-6">
-    <h1 class="text-xl font-bold text-center text-gray-800">My Event App</h1>
+    <h1 class="text-xl font-bold text-center text-gray-800">Food menu of ada beach bar</h1>
     <p class="text-center text-gray-600 mb-4">View and filter the events below:</p>
 
     <select bind:value={selectedCategory} onchange={filterEvents} 
@@ -48,10 +49,27 @@
 
     <div class="mt-4">
         {#each filteredEvents as event (event.id)}
-            <div class="p-4 border border-gray-200 rounded-lg bg-gray-50 mt-2 transition-transform hover:translate-y-[-3px]" animate:flip>
-                <p class="text-gray-800 font-semibold">{event.title}</p>
-                <p class="text-gray-600 text-sm">{new Date(event.start_date).toDateString()}</p>
+          <div 
+            class="p-4 border border-gray-200 rounded-lg bg-gray-50 mt-2 flex items-center justify-between gap-4 transition-transform hover:translate-y-[-3px]" 
+            animate:flip
+          >
+            <!-- Left Side (Text) -->
+            <div class="flex-1">
+              <p class="text-gray-800 font-semibold">{event.title}</p>
+              <p class="text-gray-800">{event.description}</p>
+            
             </div>
+      
+            <!-- Right Side (Image) -->
+            <div class="w-48 h-32 flex-shrink-0">
+              <img 
+                src={event.image} 
+                alt="Event Image" 
+                class="w-full h-full object-cover rounded-md"
+              />
+            </div>
+          </div>
         {/each}
-    </div>
+      </div>
+      
 </div>

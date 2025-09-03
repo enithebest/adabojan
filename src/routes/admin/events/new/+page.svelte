@@ -2,7 +2,7 @@
     let { data } = $props();
 </script>
 
-<h1 class="text-center text-4xl font-bold text-gray-900 my-6">Create New Event</h1>
+<h1 class="text-center text-4xl font-bold text-gray-900 my-6">Create New Dish</h1>
 
 <form method="POST" action="?/createEvent" class="max-w-lg mx-auto p-6 bg-white rounded-lg shadow-md space-y-4" enctype="multipart/form-data">
     <!-- Title -->
@@ -12,14 +12,14 @@
             class="w-full mt-1 px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:outline-none" />
     </div>
     <div>
-        <label for="image" class="block font-semibold text-gray-700">Title</label>
+        <label for="image" class="block font-semibold text-gray-700">Photo of the Dish</label>
         <input type="file"  name="image" placeholder="Enter the event title" required 
             class="w-full mt-1 px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:outline-none" />
     </div>
 
     <!-- Description -->
     <div>
-        <label for="description" class="block font-semibold text-gray-700">Description</label>
+        <label for="description" class="block font-semibold text-gray-700">Price</label>
         <textarea id="description" name="description" placeholder="Enter the event description" rows="4" required 
             class="w-full mt-1 px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:outline-none"></textarea>
     </div>
@@ -55,7 +55,7 @@
 
     <!-- Location -->
     <div>
-        <label for="location" class="block font-semibold text-gray-700">Location</label>
+        <label for="location" class="block font-semibold text-gray-700">Ingridients</label>
         <select id="location" name="locationId" required 
             class="w-full mt-1 px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:outline-none">
             {#each data.locations as location (location.id)}
@@ -66,7 +66,7 @@
 
     <!-- Category -->
     <div>
-        <label for="category" class="block font-semibold text-gray-700">Category</label>
+        <label for="category" class="block font-semibold text-gray-700">Category off Food</label>
         <select id="category" name="categoryId" required 
             class="w-full mt-1 px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:outline-none">
             {#each data.categories as category (category.id)}

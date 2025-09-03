@@ -10,7 +10,7 @@
 <h1 class="text-center text-4xl font-bold text-gray-900 my-8">Admin Dashboard</h1>
 
 <a href="/admin/locations/new" class="block mx-auto mb-6 w-fit px-6 py-3 bg-blue-600 text-white font-semibold text-lg rounded-lg shadow-md transition hover:bg-blue-700 hover:shadow-lg">
-	+ Create New Event
+	new Ingredients
 </a>
 
 {#if form && !form.success}
